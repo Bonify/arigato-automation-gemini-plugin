@@ -1,0 +1,12 @@
+{
+  "client_id": "https://raw.githubusercontent.com/Bonify/arigato-automation-gemini-plugin/main/oauth-client.json",
+  "client_name": "Arigato Automation for Gemini CLI",
+  "client_uri": "https://github.com/Bonify/arigato-automation-gemini-plugin",
+  "redirect_uris": [
+    "http://localhost/oauth/callback",
+    "http://127.0.0.1/oauth/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
