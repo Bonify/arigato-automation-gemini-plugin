@@ -1,6 +1,6 @@
 {
   "name": "arigato-automation",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "Work on your Arigato Automation workflows for Shopify from Gemini CLI: build a workflow that fits the ones you have, find out why a run failed, write and check Twig, set up a schedule or a bulk run, and check your whole account.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
