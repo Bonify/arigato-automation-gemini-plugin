@@ -21,11 +21,15 @@ A page opens in Arigato Automation in your Shopify admin. It names the store, an
 ## What you get
 
 - **The connection** to the Arigato Automation server, which gives Gemini its tools. There is no key to copy: you sign in with Shopify.
-- **Nine skills.** A skill is a set of instructions that tells Gemini how to do a job with the tools.
+- **Thirteen skills.** A skill is a set of instructions that tells Gemini how to do a job with the tools.
 
 | Skill | What it does |
 |---|---|
 | `build-optimized-workflows` | Make a workflow, or add steps to one, in a way that fits the workflows you have |
+| `workflow-conflict-check` | Check a new or changed workflow against your other workflows |
+| `workflow-loops` | Add a loop that runs steps for each item of a list |
+| `workflow-custom-code` | Decide when a part needs custom code, and use it within its limits |
+| `workflow-efficiency` | Make a workflow run only when it has work to do |
 | `debug-workflow-run` | Find out why a run failed, was skipped, or did not start |
 | `review-workflow` | Explain a workflow and check it before you turn it on |
 | `write-twig` | Write and check Twig and Custom Action code |
@@ -57,7 +61,7 @@ gemini extensions update arigato-automation
 |---|---|
 | `gemini-extension.json` | The extension: its name, its version and the server address |
 | `GEMINI.md` | What Gemini reads about Arigato at the start of each session |
-| `skills/` | The nine skills. They are copies of the skills in `Bonify/arigato-automation-plugins`: change them there |
+| `skills/` | The thirteen skills. They are copies of the skills in `Bonify/arigato-automation-plugins`: change them there |
 | `oauth-client.json` | What the Arigato server reads to know that the sign-in comes from this extension. Do not move or rename it: its address is the extension's client id |
 
 ## Help
