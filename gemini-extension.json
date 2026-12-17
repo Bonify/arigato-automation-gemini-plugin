@@ -1,17 +1,17 @@
 {
-  "name": "arigato-automation",
+  "name": "arigato-automation-aa-p5",
   "version": "0.1.10",
-  "description": "Work on your Arigato Automation workflows for Shopify from Gemini CLI: build a workflow that fits the ones you have, find out why a run failed, write and check Twig, set up a schedule or a bulk run, and check your whole account.",
+  "description": "TESTING ONLY. The Arigato Automation extension, connected to the aa-p5 environment.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "arigato": {
-      "httpUrl": "https://apps.bonify.io/api/v2/mcp",
+      "httpUrl": "https://aa-p5.projects.bonify.io/api/v2/mcp",
       "timeout": 60000,
       "oauth": {
         "enabled": true,
-        "clientId": "https://raw.githubusercontent.com/Bonify/arigato-automation-gemini-plugin/main/oauth-client.json",
-        "authorizationUrl": "https://apps.bonify.io/oauth/triggers/authorize",
-        "tokenUrl": "https://apps.bonify.io/oauth/triggers/token"
+        "clientId": "https://raw.githubusercontent.com/Bonify/arigato-automation-gemini-plugin/testing-aa-p5/oauth-client.json",
+        "authorizationUrl": "https://aa-p5.projects.bonify.io/oauth/triggers/authorize",
+        "tokenUrl": "https://aa-p5.projects.bonify.io/oauth/triggers/token"
       }
     }
   }
