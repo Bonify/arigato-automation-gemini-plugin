@@ -1,6 +1,6 @@
 {
-  "client_id": "https://raw.githubusercontent.com/Bonify/arigato-automation-gemini-plugin/main/oauth-client.json",
-  "client_name": "Arigato Automation for Gemini CLI",
+  "client_id": "https://raw.githubusercontent.com/Bonify/arigato-automation-gemini-plugin/testing-aa-p3/oauth-client.json",
+  "client_name": "Arigato Automation for Gemini CLI (aa-p3)",
   "client_uri": "https://github.com/Bonify/arigato-automation-gemini-plugin",
   "redirect_uris": [
     "http://localhost/oauth/callback",
